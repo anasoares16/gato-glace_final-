@@ -185,7 +185,7 @@ public class App {
         }
 
         if (itemToManage == null) {
-            System.out.println("❌ Produto com ID " + productIdToManage + " não encontrado no estoque.");
+            System.out.println(" Produto com ID " + productIdToManage + " não encontrado no estoque.");
             return;
         }
 
